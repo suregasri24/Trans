@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "transformer_calc/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "transformer_calc/wsgi.py"
+    }
+  ]
+}
